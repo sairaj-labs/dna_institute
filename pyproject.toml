@@ -1,0 +1,34 @@
+[project]
+name = "genome-project"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "sairaj-labs",email = "155814214+sairaj-labs@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi (>=0.136.1,<0.137.0)",
+    "uvicorn (>=0.47.0,<0.48.0)",
+    "pydantic (>=2.13.4,<3.0.0)",
+    "pydantic-settings (>=2.14.1,<3.0.0)",
+    "psycopg2-binary (>=2.9.12,<3.0.0)",
+    "python-multipart (>=0.0.28,<0.0.29)",
+    "pyjwt (>=2.12.1,<3.0.0)",
+    "argon2-cffi (>=25.1.0,<26.0.0)",
+    "passlib (>=1.7.4,<2.0.0)",
+    "alembic (>=1.18.4,<2.0.0)",
+    "sqlalchemy (>=2.0.49,<3.0.0)",
+    "email-validator (>=2.3.0,<3.0.0)",
+    "python-dateutil (>=2.9.0.post0,<3.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "genome_project", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+start="src.genome_project.main:start"
